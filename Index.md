@@ -1,6 +1,6 @@
 fuck informatics all my homies hate informatics
 
-* Chapter 1
+* [Chapter 1](https://github.com/jamanddounts/Python-answers/wiki/Chapter-1)
 * Chapter 2
 * Chapter 3
 * Chapter 4
