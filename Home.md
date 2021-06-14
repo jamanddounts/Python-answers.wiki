@@ -13,3 +13,5 @@ fuck informatics all my homies hate informatics
 * Chapter 11
 * Chapter 12
 * Chapter 13
+
+![](https://pbs.twimg.com/media/EnndwvUUwAAQRr6.jpg)
