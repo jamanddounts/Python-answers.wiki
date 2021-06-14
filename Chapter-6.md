@@ -1,1 +1,7 @@
-[6-4](https://github.com/jamanddounts/Python-answers/blob/e3130f49be1d6920b2e4ae21425d7c94c4e6189c/6-4)
+* [6-4](https://github.com/jamanddounts/Python-answers/blob/e3130f49be1d6920b2e4ae21425d7c94c4e6189c/6-4)
+* [6-5 (Extra assignment)](https://github.com/jamanddounts/Python-answers/blob/a021d5f81b20ebcb1145517e1205164893017ad2/6-5%20(extra))
+* [6-7](https://github.com/jamanddounts/Python-answers/blob/93efb8494bcfbeba6e70ed866c333da798e6ae46/6-7)
+* [6-9](https://github.com/jamanddounts/Python-answers/blob/65a9fd8e78e237937ea5e87086b73494fc1b0833/6-9)
+* [6-10](https://github.com/jamanddounts/Python-answers/blob/37f4508e173fd3e78602a5061cca58c6ca1bd745/6-10)
+* [6-12](https://github.com/jamanddounts/Python-answers/blob/cf188812d65478446cf5e2a1ae7d16956fc6f568/6-12)
+* [6-14 (Extra assignment)](https://github.com/jamanddounts/Python-answers/blob/9948ba7a52befc090d316f120a3cead771ae4509/6-14%20(extra))
