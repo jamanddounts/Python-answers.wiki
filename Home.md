@@ -6,7 +6,7 @@ fuck informatics all my homies hate informatics
 * [Chapter 4](https://github.com/jamanddounts/Python-answers/wiki/Chapter-4)
 * [Chapter 5](https://github.com/jamanddounts/Python-answers/wiki/Chapter-5)
 * [Chapter 6](https://github.com/jamanddounts/Python-answers/wiki/Chapter-6)
-* Chapter 7
+* [Chapter 7](https://github.com/jamanddounts/Python-answers/wiki/Chapter-7)
 * Chapter 8
 * Chapter 9
 * Chapter 10
