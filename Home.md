@@ -11,7 +11,7 @@ fuck informatics all my homies hate informatics
 * [Chapter 9](https://github.com/jamanddounts/Python-answers/wiki/Chapter-9)
 * [Chapter 10](https://github.com/jamanddounts/Python-answers/wiki/Chapter-10)
 * [Chapter 11](https://github.com/jamanddounts/Python-answers/wiki/Chapter-11)
-* Chapter 12
-* Chapter 13
+* [Chapter 12](https://github.com/jamanddounts/Python-answers/wiki/Chapter-12)
+* [Chapter 13](https://github.com/jamanddounts/Python-answers/wiki/Chapter-13)
 
 ![](https://pbs.twimg.com/media/EnndwvUUwAAQRr6.jpg)
