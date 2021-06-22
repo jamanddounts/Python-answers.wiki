@@ -1,7 +1,12 @@
-* [7-4](https://github.com/jamanddounts/Python-answers/blob/d09ff5deedad0b7e3977fd477c5863e118f823db/7-4)
-* [7-5](https://github.com/jamanddounts/Python-answers/blob/12aa245da2802f81a5a5b39c1c5f4b3aa9f4dba4/7-5)
-* [7-6 (Extra Assignment)](https://github.com/jamanddounts/Python-answers/blob/a3d789607c4289c058661b29d16a17f0ca2308fe/7-6%20(extra))
-* [7-9](https://github.com/jamanddounts/Python-answers/blob/e60fdbdfca3d4ded1e0f2bdaa32391746655f5b5/7-9)
-* [7-11](https://github.com/jamanddounts/Python-answers/blob/6f4b436afaf7a6ce874385d361788329ced73cba/7-11)
-* [7-13](https://github.com/jamanddounts/Python-answers/blob/03fe3cf24a807760533fe46b03c1c77fc3f3b0a3/7-13)
-* [7-14 (Extra Assignment)](https://github.com/jamanddounts/Python-answers/blob/b77e20b1a2e76fe43d147a8747264d54ea18594d/7-14%20(extra))
+answers to chapter 7 
+
+* [7-4](https://github.com/jamanddounts/Python-answers/blob/main/7-4.py)
+* [7-5](https://github.com/jamanddounts/Python-answers/blob/main/7-5.py)
+* [7-6 (Extra Assignment)](https://github.com/jamanddounts/Python-answers/blob/main/7-6%20(extra).py)
+* [7-9](https://github.com/jamanddounts/Python-answers/blob/main/7-9.py)
+* [セブン-イレブン](https://github.com/jamanddounts/Python-answers/blob/main/7-11.py)
+* [7-13](https://github.com/jamanddounts/Python-answers/blob/main/7-13.py)
+* [7-14 (Extra Assignment)](https://github.com/jamanddounts/Python-answers/blob/main/7-14%20(extra).py)
+
+
+![](https://imgur.com/8duRaeT)
