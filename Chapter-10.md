@@ -1,6 +1,6 @@
 answers to chapter 10
 
-* [x-2(lol)](https://github.com/jamanddounts/Python-answers/blob/ea9a0834a3af35d940688812f52f7722da31d118/10-2.py)
+* [x-2](https://github.com/jamanddounts/Python-answers/blob/ea9a0834a3af35d940688812f52f7722da31d118/10-2.py)
 * [10-4](https://github.com/jamanddounts/Python-answers/blob/f934d587de07d1ebc1383f245386c26a57e226de/10-4.py)
 * [10-5](https://github.com/jamanddounts/Python-answers/blob/35b97ca438ddde4d9b1131783d83a68f77858d6d/10-5.py)
 * [10-6](https://github.com/jamanddounts/Python-answers/blob/86cf9e3189cf01a6c16b49d64d9b7c2d51420a21/10-6.py)
@@ -12,3 +12,5 @@ answers to chapter 10
 * [10-14 (Extra Assignment)](https://github.com/jamanddounts/Python-answers/blob/00dec47c55ea283161decbb3688bc6e970a828cf/10-14%20(extra).py)
 
 this must be the longest goddamn chapter ever.... that said half of the exercises are extras... skip them for your sanity...
+
+![](https://i1.wp.com/kanzakikarin.com/wp-content/uploads/michi_anime_j_24.gif?resize=320%2C270)
